@@ -4,6 +4,8 @@ All notable changes to ServerCore are documented here. The format is based on [K
 
 ## [Unreleased]
 
+## [3.3.0-exp.1] - 2026-12-04
+
 ### Fixed
 
 - Builds for game version 3.5.0 EXP b10, which changed the log listener and `Log.Error` signatures.
@@ -70,6 +72,7 @@ This build is for game version 3.3.0 EXP b14.
 The last release of PrismaCore by Prisma501, for game version 3.2.0 b10. This is the baseline ServerCore continues from.
 
 [Unreleased]: https://github.com/gettakaro/ServerCore-7d2d/commits/experimental
+[3.3.0-exp.1]: https://github.com/gettakaro/ServerCore-7d2d/releases/tag/v3.3.0-exp.1
 [3.3.0]: https://github.com/gettakaro/ServerCore-7d2d/releases/tag/v3.3.0
 [3.2.0-exp.1]: https://github.com/gettakaro/ServerCore-7d2d/releases/tag/v3.2.0-exp.1
 [3.2.0]: https://github.com/gettakaro/ServerCore-7d2d/releases/tag/v3.2.0
