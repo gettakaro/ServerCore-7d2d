@@ -6,6 +6,8 @@ All notable changes to ServerCore are documented here. The format is based on [K
 
 ## [3.3.0-exp.1] - 2026-12-04
 
+This build is for game version 3.5.0 EXP b10. It has everything in 3.3.0.
+
 ### Fixed
 
 - Builds for game version 3.5.0 EXP b10, which changed the log listener and `Log.Error` signatures.
