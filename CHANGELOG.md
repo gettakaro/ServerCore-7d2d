@@ -4,6 +4,11 @@ All notable changes to ServerCore are documented here. The format is based on [K
 
 ## [Unreleased]
 
+### Fixed
+
+- Builds for game version 3.5.0 EXP b10, which changed the log listener and `Log.Error` signatures.
+- A failing Web API handler logs its name again instead of a literal `{0}`.
+
 ## [3.3.0] - 2026-10-28
 
 This release is for game version 3.4.0 b6, like 3.2.0.

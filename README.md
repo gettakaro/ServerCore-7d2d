@@ -27,7 +27,7 @@ ServerCore 3.3.0 is a drop-in replacement for PrismaCore 2.5. Console commands (
 | 3.3.0 | – | 3.4.0 b6 |
 | 3.2.0 | – | 3.4.0 b6 |
 | 3.1.0 | – | 3.3.0 b18 |
-| 3.2.0-exp.N (pre-release) | – | 3.4.0 EXP (experimental branch) |
+| 3.3.0-exp.N (pre-release) | – | 3.5.0 EXP b10 (experimental branch) |
 | – | 2.5 (last PrismaCore release) | 3.2.0 b10 |
 
 Pre-releases are built from the `experimental` branch for the game's experimental branch. See [RELEASING.md](RELEASING.md) for how releases are made.
