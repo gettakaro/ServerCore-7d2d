@@ -1,9 +1,9 @@
 {
-  "version": "3.5.0 EXP b10",
+  "version": "unknown (build 27153355)",
   "app": 294420,
   "depot": 294422,
   "branch": "latest_experimental",
-  "buildid": 27073400,
-  "manifest": "525357932650076311",
-  "assemblyCSharpSha256": "1cb864451a39296056ad4bc9635e01cd00bc16274be4520ac5d104ac6502a84f"
+  "buildid": 27153355,
+  "manifest": "4060817899271735616",
+  "assemblyCSharpSha256": "b3a8a955bd9226da4131af53f5ced352ae3134dcb910d2241e984c582b59d3a7"
 }
