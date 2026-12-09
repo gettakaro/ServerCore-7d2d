@@ -21,7 +21,7 @@ When a release changes any of these, it's a new major version, and the [changelo
 | 3.3.0 | – | 3.4.0 b6 |
 | 3.2.0 | – | 3.4.0 b6 |
 | 3.1.0 | – | 3.3.0 b18 |
-| 3.3.0-exp.N (pre-release) | – | 3.5.0 EXP b10 (experimental branch) |
+| 3.3.0-exp.N (pre-release) | – | 3.5.0 EXP b15 (experimental branch) |
 | – | 2.5 (last PrismaCore release) | 3.2.0 b10 |
 
 Pre-releases are builds for the game's experimental branch. Use them on test servers.
