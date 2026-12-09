@@ -27,7 +27,7 @@ namespace ServerCore.Web
 
         private LogBuffer()
         {
-            Log.LogCallbacksExtended += LogCallback;
+            Log.LogCallbacksExtendedData += LogCallback;
         }
 
         public static LogBuffer Instance
