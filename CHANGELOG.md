@@ -4,6 +4,8 @@ All notable changes to ServerCore are documented here. The format is based on [K
 
 ## [Unreleased]
 
+## [3.4.0] - 2026-12-10
+
 This release is for game version 3.5.0 b16. Game version 3.4.0 is no longer supported; stay on ServerCore 3.3.0 for it.
 
 ### Added
@@ -62,6 +64,7 @@ The first ServerCore release: PrismaCore 2.5 as open source, for game version 3.
 The last release of PrismaCore by Prisma501, for game version 3.2.0 b10. This is the baseline ServerCore continues from.
 
 [Unreleased]: https://github.com/gettakaro/ServerCore-7d2d/commits/main
+[3.4.0]: https://github.com/gettakaro/ServerCore-7d2d/releases/tag/v3.4.0
 [3.3.0]: https://github.com/gettakaro/ServerCore-7d2d/releases/tag/v3.3.0
 [3.2.0]: https://github.com/gettakaro/ServerCore-7d2d/releases/tag/v3.2.0
 [3.1.0]: https://github.com/gettakaro/ServerCore-7d2d/releases/tag/v3.1.0
