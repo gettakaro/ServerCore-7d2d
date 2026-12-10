@@ -4,6 +4,19 @@ All notable changes to ServerCore are documented here. The format is based on [K
 
 ## [Unreleased]
 
+## [3.4.0] - 2026-12-10
+
+This release is for game version 3.5.0 b16. Game version 3.4.0 is no longer supported; stay on ServerCore 3.3.0 for it.
+
+### Added
+
+- `Vehicles_LockOnPlace` in `PrismaCoreSettings.xml`: when true, a vehicle a player places starts locked to that player. It's false by default, so vehicles are placed unlocked like in the base game. Requested by RippedWarrior.
+
+### Changed
+
+- Builds for game version 3.5.0 b16.
+- The web API log listener uses the game's new log event, as the old one is deprecated in 3.5.0.
+
 ## [3.3.0-exp.2] - 2026-12-09
 
 This build is for game version 3.5.0 EXP b15. It has everything in 3.3.0.
@@ -82,6 +95,7 @@ This build is for game version 3.3.0 EXP b14.
 The last release of PrismaCore by Prisma501, for game version 3.2.0 b10. This is the baseline ServerCore continues from.
 
 [Unreleased]: https://github.com/gettakaro/ServerCore-7d2d/commits/experimental
+[3.4.0]: https://github.com/gettakaro/ServerCore-7d2d/releases/tag/v3.4.0
 [3.3.0-exp.2]: https://github.com/gettakaro/ServerCore-7d2d/releases/tag/v3.3.0-exp.2
 [3.3.0-exp.1]: https://github.com/gettakaro/ServerCore-7d2d/releases/tag/v3.3.0-exp.1
 [3.3.0]: https://github.com/gettakaro/ServerCore-7d2d/releases/tag/v3.3.0
