@@ -27,7 +27,7 @@ namespace ServerCore.Web
 
         private LogBuffer()
         {
-            Log.LogCallbacksExtended += LogCallback;
+            Log.LogCallbacksExtendedData += LogCallback;
         }
 
         public static LogBuffer Instance
@@ -92,7 +92,7 @@ namespace ServerCore.Web
             }
         }
 
-        private void LogCallback(string _formattedMsg, string _plainMsg, string _trace, LogType _type, DateTime _timestamp, long _uptime)
+        private void LogCallback(string _formattedMsg, string _plainMsg, string _trace, LogType _type, DateTime _timestamp, long _uptime, in LoggerData _data)
         {
             LogEntry le = new LogEntry();
 

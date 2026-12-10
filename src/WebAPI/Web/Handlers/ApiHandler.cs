@@ -82,7 +82,7 @@ namespace ServerCore.Web.Handlers
             }
             catch (Exception e)
             {
-                Log.Error("Error in ApiHandler.HandleRequest(): Handler {0} threw an exception:", api.Name);
+                Log.Error($"Error in ApiHandler.HandleRequest(): Handler {api.Name} threw an exception:");
                 Log.Exception(e);
                 _resp.StatusCode = (int)HttpStatusCode.InternalServerError;
             }

@@ -4,9 +4,16 @@ All notable changes to ServerCore are documented here. The format is based on [K
 
 ## [Unreleased]
 
+This release is for game version 3.5.0 b16. Game version 3.4.0 is no longer supported; stay on ServerCore 3.3.0 for it.
+
 ### Added
 
 - `Vehicles_LockOnPlace` in `PrismaCoreSettings.xml`: when true, a vehicle a player places starts locked to that player. It's false by default, so vehicles are placed unlocked like in the base game. Requested by RippedWarrior.
+
+### Changed
+
+- Builds for game version 3.5.0 b16.
+- The web API log listener uses the game's new log event, as the old one is deprecated in 3.5.0.
 
 ## [3.3.0] - 2026-10-28
 
